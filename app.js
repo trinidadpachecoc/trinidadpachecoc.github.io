@@ -210,7 +210,8 @@
         try { stage.setPointerCapture(pid); } catch (_) {}
         stage.classList.add('dragging');
       }
-      if (dragging) { offset -= dx * 0.12; vel = -dx * 0.12 * 60; }
+      // el abanico sigue al dedo: grados por píxel según el radio del arco
+      if (dragging) { const k = 180 / (Math.PI * G.R); offset += dx * k; vel = dx * k * 60; }
     });
     const end = () => {
       down = false; if (!dragging) return;
