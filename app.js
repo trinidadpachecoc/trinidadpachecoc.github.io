@@ -198,7 +198,7 @@
     // arrastrar para girar (mouse y dedo)
     let moved = 0, down = false, pid = null;
     stage.addEventListener('pointerdown', e => {
-      if (e.target.closest('.folder')) return;
+      if (e.pointerType === 'touch' || e.target.closest('.folder')) return;
       // todavía no es arrastre: si no se mueve, el clic abre el proyecto
       down = true; dragging = false; moved = 0; lastX = e.clientX; vel = 0; pid = e.pointerId;
     });
@@ -218,6 +218,29 @@
       dragging = false; stage.classList.remove('dragging'); speed = Math.max(-120, Math.min(120, vel));
     };
     stage.addEventListener('pointerup', end); stage.addEventListener('pointercancel', end);
+    // dedo (iPhone/Android): eventos touch directos, el abanico sigue al dedo
+    let tx = 0, ty = 0, tlast = 0, axis = null;
+    stage.addEventListener('touchstart', e => {
+      if (e.touches.length !== 1 || e.target.closest('.folder')) return;
+      const t = e.touches[0]; tx = lastX = t.clientX; ty = t.clientY; tlast = performance.now();
+      down = true; dragging = false; moved = 0; vel = 0; axis = null;
+    }, { passive: true });
+    stage.addEventListener('touchmove', e => {
+      if (!down) return;
+      const t = e.touches[0];
+      if (!axis) {
+        const ax = Math.abs(t.clientX - tx), ay = Math.abs(t.clientY - ty);
+        if (ax < 6 && ay < 6) return;
+        axis = ax > ay ? 'x' : 'y';
+        if (axis === 'y') { down = false; return; }   // deja hacer scroll vertical
+        dragging = true; setHover(-1); seek = null; stage.classList.add('dragging');
+      }
+      e.preventDefault();
+      const now = performance.now(), dx = t.clientX - lastX; lastX = t.clientX; moved += Math.abs(dx);
+      const k = 180 / (Math.PI * G.R), dt = Math.max(8, now - tlast) / 1000; tlast = now;
+      offset += dx * k; vel = vel * 0.6 + (dx * k / dt) * 0.4;
+    }, { passive: false });
+    stage.addEventListener('touchend', end); stage.addEventListener('touchcancel', end);
     stage.addEventListener('click', e => { if (moved > 6) { e.preventDefault(); e.stopPropagation(); } }, true);
     // clic en una foto: baja a ese proyecto en la grilla y lo destaca
     cards.forEach(c => c.addEventListener('click', e => {

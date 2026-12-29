@@ -66,7 +66,7 @@ img { display: block; max-width: 100%; }
 .folder:hover .cursor { transform: translate(-6px, -6px); }
 .folder-label { position: absolute; left: 6%; top: calc(100% + 24px); font-size: 14px; white-space: nowrap; z-index: 501; }
 
-.stage { cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.stage { cursor: grab; touch-action: pan-y pinch-zoom; user-select: none; -webkit-user-select: none; }
 .stage.dragging { cursor: grabbing; }
 .card {
   position: absolute; left: 0; top: 0; will-change: transform, opacity;
