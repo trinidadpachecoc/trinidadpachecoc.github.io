@@ -148,7 +148,7 @@ a:focus:not(:focus-visible) { outline: none; }
 
 .contact { background: var(--ink); color: var(--bg); padding: clamp(70px, 12vw, 160px) var(--pad) 28px; }
 .contact-kicker { font-size: 15px; color: #9b9a95; margin-bottom: 18px; }
-.contact-mail { display: inline-block; font-size: clamp(28px, 6.4vw, 104px); font-weight: 900; letter-spacing: -.05em; line-height: 1; word-break: break-all; border-bottom: 3px solid transparent; transition: border-color .3s; }
+.contact-mail { display: inline-block; font-size: min(104px, calc((100vw - 2 * var(--pad)) / 14.5)); font-weight: 900; letter-spacing: -.05em; line-height: 1; white-space: nowrap; border-bottom: 3px solid transparent; transition: border-color .3s; }
 .contact-mail:hover { border-color: currentColor; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 40px; }
 .contact-links .pill:hover { background: var(--bg); color: var(--ink); }
