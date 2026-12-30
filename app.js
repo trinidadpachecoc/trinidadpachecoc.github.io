@@ -4,7 +4,6 @@
   const LINKS = {
     email: 'trinidadpachecoc@gmail.com',
     linkedin: 'https://www.linkedin.com/in/maria-trinidad-pacheco-cepeda-a22b9a36a/',
-    instagram: 'https://www.instagram.com/_trinipacheco/',
     cv: 'cv/Trinidad_Pacheco_CV.pdf'
   };
   const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -63,7 +62,7 @@
 
     <section class="about" id="sobre-mi">
       <div class="sec-head"><h2>Sobre mí</h2></div>
-      <p class="statement reveal">Me interesa que una marca se vea bien <em>y, además, venda.</em></p>
+      <p class="statement reveal">Diseño desde las personas: <em>cómo entienden, sienten y eligen.</em></p>
       <div class="about-grid">
         <div class="cv-card reveal">
           <a class="cv-thumb" href="${LINKS.cv}" target="_blank" rel="noopener" aria-label="Ver currículum en PDF">
@@ -96,7 +95,6 @@
       <div class="contact-links">
         <a class="pill" href="${LINKS.cv}" target="_blank" rel="noopener">Currículum ↗</a>
         <a class="pill" href="${LINKS.linkedin}" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="pill" href="${LINKS.instagram}" target="_blank" rel="noopener">Instagram ↗</a>
       </div>
       <footer class="foot"><span>© 2026 Trinidad Pacheco</span><span>Santiago, Chile</span></footer>
     </section>`;
