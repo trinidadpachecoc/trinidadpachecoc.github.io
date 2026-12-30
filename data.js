@@ -129,7 +129,7 @@ window.PROJECTS = [
    },
    {
     "type": "button",
-    "href": "https://drive.google.com/file/d/1fAtnDRTdWLDkq1jOIBHc-xpSMykb9uk0/view",
+    "href": "docs/Tecnomat-Merchandising-Edifica-2026.pdf",
     "label": "Ver ficha de merchandising (PDF)"
    }
   ]
@@ -482,136 +482,130 @@ window.PROJECTS = [
   "cover": "img/0ada6a02-d7cc.jpg",
   "hover": "img/b1251b8a-9ece.jpg",
   "modules": [
+ {
+  "type": "image",
+  "imgs": [
+   "img/7c22ee2c-5ee2.png"
+  ]
+ },
+ {
+  "type": "text",
+  "blocks": [
    {
-    "type": "image",
-    "imgs": [
-     "img/7c22ee2c-5ee2.png"
-    ]
+    "t": "h",
+    "v": "Contexto"
    },
    {
-    "type": "text",
-    "blocks": [
-     {
-      "t": "h",
-      "v": "Contexto"
-     },
-     {
-      "t": "p",
-      "v": "En Empresas Tecnomat, importadora de planchas y revestimientos, soy la única persona a cargo del diseño y el marketing desde octubre de 2025. Este caso reúne la marca y el material de venta."
-     },
-     {
-      "t": "h",
-      "v": "Desafío"
-     },
-     {
-      "t": "p",
-      "v": "Vendedores y distribuidores necesitaban material de venta actualizado y con una misma línea gráfica: un catálogo con todas las líneas de producto y fichas técnicas claras, en digital e impreso."
-     },
-     {
-      "t": "h",
-      "v": "Cómo lo abordé"
-     },
-     {
-      "t": "p",
-      "v": "• Marca: creé el brandbook y lo apliqué en papelería, uniformes y la fachada de la nueva bodega."
-     },
-     {
-      "t": "p",
-      "v": "• Catálogo 2026: diseño editorial con un sistema de íconos para comunicar las características de cada producto."
-     },
-     {
-      "t": "p",
-      "v": "• Fichas técnicas: rediseñé las 14 fichas técnicas de la empresa, cada una en versión digital y para impresión, con ilustraciones técnicas de instalación, y sistematicé el proceso para crear las nuevas y corregir las existentes."
-     },
-     {
-      "t": "p",
-      "v": "• Papelería: tarjetas, carpetas, credenciales y piezas corporativas."
-     }
-    ]
+    "t": "p",
+    "v": "En Empresas Tecnomat, importadora de planchas y revestimientos, soy la única persona a cargo del diseño y el marketing desde octubre de 2025. Este caso reúne la marca y el material de venta."
    },
    {
-    "type": "image",
-    "imgs": [
-     "img/2dccc089-6671.png"
-    ]
+    "t": "h",
+    "v": "Desafío"
    },
    {
-    "type": "image",
-    "imgs": [
-     "img/9e8cdc76-da90.jpg"
-    ]
+    "t": "p",
+    "v": "Vendedores y distribuidores necesitaban material de venta actualizado y con una misma línea gráfica: un catálogo con todas las líneas de producto y fichas técnicas claras, en digital e impreso."
    },
    {
-    "type": "button",
-    "href": "https://www.empresastecnomat.cl/wp-content/uploads/2025/04/Empresas-Tecnomat-Ficha-tecnica-Siding-Metalico.pdf",
-    "label": "Ver ficha técnica: siding metálico"
+    "t": "h",
+    "v": "Cómo lo abordé"
    },
    {
-    "type": "image",
-    "imgs": [
-     "img/367f961d-89fc.png"
-    ]
+    "t": "p",
+    "v": "• Marca: creé el brandbook y lo apliqué en papelería, uniformes y la fachada de la nueva bodega."
    },
    {
-    "type": "image",
-    "imgs": [
-     "img/4e745920-b41f.jpg"
-    ]
+    "t": "p",
+    "v": "• Catálogo 2026: diseño editorial con un sistema de íconos para comunicar las características de cada producto."
    },
    {
-    "type": "button",
-    "href": "docs/Tecnomat-Catalogo-2026.pdf",
-    "label": "Conocer catálogo"
+    "t": "p",
+    "v": "• Fichas técnicas: rediseñé las 14 fichas técnicas de la empresa, cada una en versión digital y para impresión, con ilustraciones técnicas de instalación, y sistematicé el proceso para crear las nuevas y corregir las existentes."
    },
    {
-    "type": "text",
-    "blocks": [
-     {
-      "t": "h",
-      "v": "Resultado"
-     },
-     {
-      "t": "p",
-      "v": "14 fichas técnicas y un catálogo 2026 con la misma línea gráfica, que vendedores y distribuidores usan en digital e impreso. Cada ficha nueva se hace con un proceso ya definido."
-     }
-    ]
-   },
-   {
-    "type": "text",
-    "blocks": [
-     {
-      "t": "h",
-      "v": "Manual de marca y aplicaciones"
-     },
-     {
-      "t": "p",
-      "v": "El manual de marca reúne logo, colores, tipografías y aplicaciones, para que cualquier pieza nueva salga con la misma identidad: tarjetas, lanyards, adhesivos y papelería. Para la sala de ventas diseñé también un calendario anual de eventos."
-     }
-    ]
-   },
-   {
-    "type": "image",
-    "imgs": [
-     "img/c30f73ab-af46.jpg"
-    ]
-   },
-   {
-    "type": "image",
-    "imgs": [
-     "img/58cab22f-1ec1.jpg"
-    ]
-   },
-   {
-    "type": "button",
-    "href": "https://drive.google.com/file/d/19Lfkzc9iQqpVjaM22ppLUosmkMYKPPQN/view",
-    "label": "Ver manual de marca (PDF)"
-   },
-   {
-    "type": "button",
-    "href": "https://www.empresastecnomat.cl/wp-content/uploads/2025/05/Empresas-Tecnomat-Ficha-tecnica-Policarbonato-alveolar.pdf",
-    "label": "Ver ficha técnica: policarbonato alveolar"
+    "t": "p",
+    "v": "• Papelería: tarjetas, carpetas, credenciales y piezas corporativas."
    }
   ]
+ },
+ {
+  "type": "gallery",
+  "imgs": [
+   "img/2dccc089-6671.png",
+   "img/9e8cdc76-da90.jpg"
+  ]
+ },
+ {
+  "type": "button",
+  "href": "docs/Tecnomat-Catalogo-2026.pdf",
+  "label": "Conocer catálogo"
+ },
+ {
+  "type": "button",
+  "href": "docs/Tecnomat-Ficha-Siding-metalico.pdf",
+  "label": "Ficha: siding metálico"
+ },
+ {
+  "type": "button",
+  "href": "docs/Tecnomat-Ficha-Deck-WPC.pdf",
+  "label": "Ficha: deck WPC"
+ },
+ {
+  "type": "button",
+  "href": "docs/Tecnomat-Ficha-Aluminio-compuesto.pdf",
+  "label": "Ficha: aluminio compuesto"
+ },
+ {
+  "type": "button",
+  "href": "docs/Tecnomat-Ficha-Policarbonato-alveolar.pdf",
+  "label": "Ficha: policarbonato alveolar"
+ },
+ {
+  "type": "text",
+  "blocks": [
+   {
+    "t": "h",
+    "v": "Resultado"
+   },
+   {
+    "t": "p",
+    "v": "14 fichas técnicas y un catálogo 2026 con la misma línea gráfica, que vendedores y distribuidores usan en digital e impreso. Cada ficha nueva se hace con un proceso ya definido."
+   }
+  ]
+ },
+ {
+  "type": "text",
+  "blocks": [
+   {
+    "t": "h",
+    "v": "Manual de marca y aplicaciones"
+   },
+   {
+    "t": "p",
+    "v": "El manual de marca reúne logo, colores, tipografías y aplicaciones, para que cualquier pieza nueva salga con la misma identidad: tarjetas, lanyards, adhesivos y papelería. Para la sala de ventas diseñé también un calendario anual de eventos."
+   }
+  ]
+ },
+ {
+  "type": "gallery",
+  "imgs": [
+   "img/367f961d-89fc.png",
+   "img/c30f73ab-af46.jpg"
+  ]
+ },
+ {
+  "type": "image",
+  "imgs": [
+   "img/58cab22f-1ec1.jpg"
+  ]
+ },
+ {
+  "type": "button",
+  "href": "docs/Tecnomat-Manual-de-marca.pdf",
+  "label": "Ver manual de marca (PDF)"
+ }
+]
  },
  {
   "slug": "imanix",
@@ -742,7 +736,7 @@ window.PROJECTS = [
    },
    {
     "type": "button",
-    "href": "https://drive.google.com/file/d/16X0GBEs4AnzrhppOHLU32FzWwct5CueJ/view?usp=sharing",
+    "href": "docs/Mobs-Manual-de-marca.pdf",
     "label": "Ver manual de marca completo"
    },
    {
