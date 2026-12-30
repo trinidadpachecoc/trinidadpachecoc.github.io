@@ -337,7 +337,7 @@ window.PROJECTS = [
      },
      {
       "t": "p",
-      "v": "En Empresas Tecnomat, importadora de planchas y revestimientos, soy la única persona a cargo del diseño y el marketing desde octubre de 2025. Este caso reúne el trabajo en sus salas de ventas."
+      "v": "En Empresas Tecnomat, importadora de planchas y revestimientos, lidero el diseño y el marketing de punta a punta desde octubre de 2025. Este caso reúne el trabajo en sus salas de ventas."
      },
      {
       "t": "h",
@@ -497,7 +497,7 @@ window.PROJECTS = [
    },
    {
     "t": "p",
-    "v": "En Empresas Tecnomat, importadora de planchas y revestimientos, soy la única persona a cargo del diseño y el marketing desde octubre de 2025. Este caso reúne la marca y el material de venta."
+    "v": "En Empresas Tecnomat, importadora de planchas y revestimientos, lidero el diseño y el marketing de punta a punta desde octubre de 2025. Este caso reúne la marca y el material de venta."
    },
    {
     "t": "h",
