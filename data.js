@@ -401,7 +401,7 @@ window.PROJECTS = [
    },
    {
     "type": "button",
-    "href": "https://drive.google.com/file/d/1X5ccXqpq9piymlB34OYFWPBfn2ovCpkX/view?usp=sharing",
+    "href": "docs/Tecnomat-Exhibidores.pdf",
     "label": "Ver gráficas exhibidores"
    },
    {
@@ -430,7 +430,7 @@ window.PROJECTS = [
    },
    {
     "type": "button",
-    "href": "https://www.icloud.com/iclouddrive/0ce3WgZ7-4w7jjwC9RUchRKzA",
+    "href": "docs/Tecnomat-Senaletica.pdf",
     "label": "Ver gráficas señalética"
    },
    {
@@ -543,8 +543,8 @@ window.PROJECTS = [
    },
    {
     "type": "button",
-    "href": "https://www.empresastecnomat.cl/wp-content/uploads/2026/02/Empresas-Tecnomat-Ficha-tecnica-Piso-vinilico-SPC.pdf",
-    "label": "Ver ficha técnica: piso SPC"
+    "href": "https://www.empresastecnomat.cl/wp-content/uploads/2025/04/Empresas-Tecnomat-Ficha-tecnica-Siding-Metalico.pdf",
+    "label": "Ver ficha técnica: siding metálico"
    },
    {
     "type": "image",
@@ -560,12 +560,7 @@ window.PROJECTS = [
    },
    {
     "type": "button",
-    "href": "https://drive.google.com/file/d/1my2-Rgh1V37xDpFQVi_UE6MzxfP2b3BG/view?usp=sharing",
-    "label": "Ver gráficas"
-   },
-   {
-    "type": "button",
-    "href": "https://www.empresastecnomat.cl/wp-content/uploads/2026/03/Empresas-Tecnomat-Catalogo-2026-DIGITAL.pdf",
+    "href": "docs/Tecnomat-Catalogo-2026.pdf",
     "label": "Conocer catálogo"
    },
    {
@@ -613,8 +608,8 @@ window.PROJECTS = [
    },
    {
     "type": "button",
-    "href": "https://www.empresastecnomat.cl/wp-content/uploads/2026/04/Empresas-Tecnomat-Ficha-tecnica-Cortavista.pdf",
-    "label": "Ver ficha técnica: cortavista"
+    "href": "https://www.empresastecnomat.cl/wp-content/uploads/2025/05/Empresas-Tecnomat-Ficha-tecnica-Policarbonato-alveolar.pdf",
+    "label": "Ver ficha técnica: policarbonato alveolar"
    }
   ]
  },
