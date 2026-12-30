@@ -152,10 +152,14 @@
         const pout = (a - (a1 - 24)) / 24;
         if (pout > 0) { gray = Math.min(1, pout * 1.4); o = Math.max(0, 1 - Math.max(0, pout - 0.55) / 0.45); }
         const pi = +c.dataset.p, hl = hoverP >= 0 && pi === hoverP, dim = hoverP >= 0 && pi !== hoverP;
-        if (hl) { s *= 1.08; y -= 14; }
+        // resaltado suave (sin saltos): crece en su lugar, sin subir, para no escaparse del mouse
+        const k = Math.min(1, dt * 12);
+        c._h = (c._h || 0) + ((hl ? 1 : 0) - (c._h || 0)) * k;
+        c._d = (c._d || 0) + ((dim ? 1 : 0) - (c._d || 0)) * k;
+        s *= 1 + 0.06 * c._h;
         c.style.transform = `translate(${x}px,${y}px) rotate(${rot}deg) scale(${s})`;
-        c.style.opacity = o * (dim ? 0.35 : 1);
-        c.style.setProperty('--gray', hl ? 0 : gray);
+        c.style.opacity = o * (1 - 0.65 * c._d);
+        c.style.setProperty('--gray', gray * (1 - c._h));
         c.style.zIndex = hl ? 400 : Math.round(300 - a);
         c.style.pointerEvents = o > 0.5 ? '' : 'none';
       });
@@ -165,7 +169,14 @@
     raf = requestAnimationFrame(tick);
 
     // pasar por una pieza o por la lista: se detiene y resalta el proyecto
+    let leaveT = null;
     const setHover = (pi, title) => {
+      // al salir, espera un instante: si entra a otra pieza no se apaga todo entre medio
+      clearTimeout(leaveT);
+      if (pi < 0 && hoverP >= 0) { leaveT = setTimeout(() => applyHover(-1), 90); return; }
+      applyHover(pi, title);
+    };
+    const applyHover = (pi, title) => {
       hoverP = pi;
       links.forEach(l => l.classList.toggle('on', +l.dataset.p === pi));
       if (pi < 0) tip.classList.remove('on'); else if (title) { tip.textContent = title; tip.classList.add('on'); }
