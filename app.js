@@ -261,7 +261,29 @@
     const i = P.findIndex(p => p.slug === slug);
     if (i < 0) { location.hash = '#/'; return; }
     const p = P[i], next = P[(i + 1) % P.length], prev = P[(i - 1 + P.length) % P.length];
-    const mods = p.modules.map(m => {
+    // Agrupa fotos seguidas en filas de igual altura (sin recortes) para que no ocupen una pantalla cada una
+    const RAT = window.RATIOS || {}, ratio = u => RAT[u] || 1.5;
+    const hidden = m => m.type === 'image' && /f1864d4d|7c22ee2c/.test(m.imgs[0]);
+    const grouped = []; let run = [], fromGallery = false;
+    const flush = () => {
+      if (!run.length) return;
+      const rows = []; let row = [], sum = 0;
+      run.forEach(u => { row.push(u); sum += ratio(u); if (sum >= 3 || row.length === 4) { rows.push(row); row = []; sum = 0; } });
+      if (row.length) {
+        const last = rows[rows.length - 1];
+        if (row.length === 1 && last && last.length < 3) last.push(row[0]); else rows.push(row);
+      }
+      rows.forEach(r => grouped.push({ type: 'row', imgs: r }));
+      run = []; fromGallery = false;
+    };
+    p.modules.forEach(m => {
+      if (hidden(m)) return;
+      if (m.type === 'gallery') { flush(); run.push(...m.imgs); fromGallery = true; }
+      else if (m.type === 'image') { if (fromGallery && run.length >= 3) flush(); run.push(m.imgs[0]); }
+      else { flush(); grouped.push(m); }
+    });
+    flush();
+    const mods = grouped.map(m => {
       if (m.type === 'text') {
         let html = '', open = false;
         m.blocks.forEach(b => {
@@ -278,7 +300,8 @@
         if (open) html += '</div></div>';
         return html;
       }
-      if (m.type === 'image' && /f1864d4d|7c22ee2c/.test(m.imgs[0])) return '';
+      if (m.type === 'row' && m.imgs.length === 1) return `<figure class="fig reveal"><img src="${m.imgs[0]}" alt="" loading="lazy"></figure>`;
+      if (m.type === 'row') return `<div class="jrow reveal">${m.imgs.map(u => `<img src="${u}" alt="" loading="lazy" style="flex-grow:${ratio(u)};aspect-ratio:${ratio(u)}">`).join('')}</div>`;
       if (m.type === 'image') return `<figure class="fig reveal"><img src="${m.imgs[0]}" alt="" loading="lazy"></figure>`;
       if (m.type === 'gallery') return `<div class="gallery g${Math.min(m.imgs.length, 4)} reveal">${m.imgs.map(u => `<img src="${u}" alt="" loading="lazy">`).join('')}</div>`;
       if (m.type === 'button') return `<a class="btn reveal" href="${m.href}" target="_blank" rel="noopener">${esc(m.label)} ↗</a>`;
@@ -325,7 +348,7 @@
   let lbList = [], lbI = 0;
   function show(i) { lbI = (i + lbList.length) % lbList.length; lbImg.src = lbList[lbI]; }
   function setupLightbox() {
-    const imgs = [...app.querySelectorAll('.case-cover img, .fig img, .gallery img')];
+    const imgs = [...app.querySelectorAll('.case-cover img, .fig img, .gallery img, .jrow img')];
     lbList = imgs.map(im => im.getAttribute('src'));
     imgs.forEach((im, i) => im.addEventListener('click', () => { show(i); lb.hidden = false; document.body.style.overflow = 'hidden'; }));
   }
