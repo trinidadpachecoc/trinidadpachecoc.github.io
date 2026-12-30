@@ -79,8 +79,8 @@
         </div>
         <div class="about-text">
           <div class="about-cols reveal">
-            <p>Soy diseñadora de la Pontificia Universidad Católica de Chile y trabajo donde se cruzan el marketing y el diseño. En Empresas Tecnomat llevo el área completa: campañas en Meta Ads y Google Ads, contenido, sala de ventas, marca, catálogo, fichas técnicas y ferias como Edifica 2026.</p>
-            <p>Uso IA para trabajar de forma sistemática: fotos de producto en todas sus variantes, reels animados y reportes semanales. También tengo mi propia marca de joyas, BEGGO.</p>
+            <p>Soy diseñadora de la Pontificia Universidad Católica de Chile. Para mí, diseñar es comunicar con empatía y una mirada integral: acompaño cada proyecto de principio a fin, desde la investigación y la comprensión de las personas hasta la creación, el desarrollo, la producción y el detalle.</p>
+            <p>Hoy lo aplico donde se cruzan el marketing y el diseño. En Empresas Tecnomat llevo el área completa: campañas en Meta Ads y Google Ads, contenido, sala de ventas, marca, catálogo, fichas técnicas y ferias como Edifica 2026. Uso IA para trabajar de forma sistemática: fotos de producto en todas sus variantes, reels animados y reportes semanales. También tengo mi propia marca de joyas, BEGGO.</p>
           </div>
           <ul class="tools reveal">
             ${['Illustrator', 'Photoshop', 'InDesign', 'Figma', 'CapCut', 'Meta Ads', 'Google Ads', 'GA4', 'Claude', 'ChatGPT', 'Gemini'].map(t => `<li>${t}</li>`).join('')}
