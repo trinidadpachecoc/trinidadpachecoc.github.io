@@ -212,7 +212,7 @@ window.PROJECTS = [
      },
      {
       "t": "p",
-      "v": "• Un tutorial de instalación de siding metálico superó las 272 mil visualizaciones en Instagram, y otros reels llegan a 97 mil, 94 mil y 86 mil."
+      "v": "• Un tutorial de instalación de siding metálico superó las 273 mil visualizaciones en Instagram, y otros reels llegan a 100 mil, 97 mil y 86 mil."
      },
      {
       "t": "h",
@@ -253,7 +253,7 @@ window.PROJECTS = [
    {
     "type": "button",
     "href": "https://www.instagram.com/reel/DVg2ZvEjNXz/",
-    "label": "Ver el reel más visto (272 mil)"
+    "label": "Ver el reel más visto (273 mil)"
    },
    {
     "type": "text",
